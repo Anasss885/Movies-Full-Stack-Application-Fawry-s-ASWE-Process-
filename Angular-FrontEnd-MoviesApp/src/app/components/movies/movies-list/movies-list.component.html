@@ -1,0 +1,32 @@
+<h2>Movies</h2>
+
+<table class="movies-table" aria-label="Movies list">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>IMDB ID</th>
+      <th>Title</th>
+      <th>Year</th>
+      <th>Poster</th>
+      <th>Plot</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let m of movies">
+      <td>{{ m.id }}</td>
+      <td>{{ m.imdb_id }}</td>
+      <td><a [routerLink]="['/movies', m.id]">{{ m.title }}</a></td>
+      <td>{{ m.year }}</td>
+      <td>
+        <img [src]="m.poster" alt="{{ m.title }}" width="80" height="100" />
+      </td>
+      <td>{{ m.plot }}</td>
+      <td>
+        <a [routerLink]="['/movies', m.id]" class="action">View</a>
+        <span class="sep">|</span>
+        <a [routerLink]="['/add-movie']" class="action">Open Form</a>
+      </td>
+    </tr>
+  </tbody>
+</table>

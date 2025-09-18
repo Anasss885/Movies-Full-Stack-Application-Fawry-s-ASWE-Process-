@@ -1,0 +1,10 @@
+<nav>
+  <a routerLink="/home">Home</a>
+  <a routerLink="/movies">Movies</a>
+  <a routerLink="/users">Users</a>
+  <span class="spacer"></span>
+
+  <span *ngIf="auth.isLoggedIn()">Hi, {{ auth.getUsername() }}</span>
+  <a *ngIf="auth.isLoggedIn()" (click)="logout()" style="cursor:pointer;">Logout</a>
+  <a *ngIf="!auth.isLoggedIn()" routerLink="/login">Logout</a>
+</nav>

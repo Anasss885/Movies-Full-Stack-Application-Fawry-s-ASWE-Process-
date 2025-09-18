@@ -1,0 +1,32 @@
+<div class="movie-form-container">
+  <h2>Add a New Movie</h2>
+
+  <form (ngSubmit)="onSubmit()" #movieForm="ngForm" class="movie-form">
+    <div class="form-group">
+      <label for="imdb_id">IMDb ID</label>
+      <input type="text" id="imdb_id" [(ngModel)]="newMovie.imdb_id" name="imdb_id" required>
+    </div>
+
+    <div class="form-group">
+      <label for="title">Title</label>
+      <input type="text" id="title" [(ngModel)]="newMovie.title" name="title" required>
+    </div>
+
+    <div class="form-group">
+      <label for="year">Year</label>
+      <input type="number" id="year" [(ngModel)]="newMovie.year" name="year" required>
+    </div>
+
+    <div class="form-group">
+      <label for="poster">Poster URL</label>
+      <input type="text" id="poster" [(ngModel)]="newMovie.poster" name="poster">
+    </div>
+
+    <div class="form-group">
+      <label for="plot">Plot</label>
+      <textarea id="plot" [(ngModel)]="newMovie.plot" name="plot"></textarea>
+    </div>
+
+    <button type="submit" [disabled]="!movieForm.form.valid">Add Movie</button>
+  </form>
+</div>

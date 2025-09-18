@@ -1,0 +1,37 @@
+h2 {
+  margin: 20px 0;
+  color: #2c3e50;
+}
+
+.movies-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+
+.movies-table th,
+.movies-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.movies-table th {
+  background: #f4f6f7;
+}
+
+.action {
+  color: #3498db;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.action:hover {
+  text-decoration: underline;
+}
+
+.sep {
+  margin: 0 6px;
+  color: #7f8c8d;
+}
